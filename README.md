@@ -256,7 +256,7 @@ The project includes:
 
 ## Author
 
-**Your Name**
+**Mittapally Prudhvi Kumar**
 
 Java Backend Developer
 
