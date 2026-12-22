@@ -82,11 +82,12 @@ git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd candidate-management-system
 ```
 
-Open the docker Desktop in System
 
 Build and start the application:
 
 ```bash
+Open the docker Desktop in System and run below docker command
+
 docker compose up --build -d
 ```
 
@@ -101,6 +102,10 @@ This command:
 The application will be available at:
 
 ```text
+http://localhost:8080/swagger-ui/index.html
+
+OR
+
 http://localhost:8080
 ```
 
